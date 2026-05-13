@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Vedecky tribunal: sleduj posledni pripad",
+      "type": "shell",
+      "command": "python tools/watch_court.py",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": false
+      }
+    },
+    {
+      "label": "Vedecky tribunal: vypis pripady",
+      "type": "shell",
+      "command": "python tools/watch_court.py --list",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      }
+    }
+  ]
+}
