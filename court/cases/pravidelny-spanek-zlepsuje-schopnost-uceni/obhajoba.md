@@ -1,5 +1,35 @@
 # Obhajoba
 
+## Strucna teze
+
+Tvrzeni "Pravidelny spanek zlepsuje schopnost uceni" je v beznem smyslu vedecky podporene. Experimentalni a prehledova literatura ukazuje, ze spanek podporuje konsolidaci pameti, a observacionalni data ukazuji, ze horsi kvalita/kratkost/nepravidelnost spanku souvisi s horsim studijnim vykonem.
+
+## Klicove dukazy
+
+### Mechanisticke a experimentalni evidence
+- **Diekelmann & Born (2010, Nat Rev Neurosci)** a **Rasch & Born (2013, Physiol Rev)** shrnuji detailni mechanismy: spanek aktivne podporuje konsolidaci pameti prostrednictvim reaktivace neuronalnich skupin a dlouhodobe potenciace, neni jen pasivni ochrana; klicove jsou pomaloveite vlny (SWS) a REM spanek.
+
+### Meta-analyzy a prehledove studie
+- **Dewald et al. (2010, Sleep Med Rev)** meta-analyza u 314 deti: vysoka kvalita, dostatek delek a niska ospalost souvisely s lepsim skolnim vykonem; nizka kvalita spanku byla spojovana s horsim akademickym vykonem.
+- **Curcio, Ferrara, De Gennaro (2006, Sleep Med Rev)** systematicky prehled: deprivace spanku a fragmentace jsou spojeny s deficity v pozornosti, pracovni pameti a dlouhodobe pameti.
+- **Lim & Dinges (2010, Psychol Bull)** meta-analyza 69 studii: akutni nedostatek spanku zhorsuje pozornost (d=0.96), pracovni pamet (d=0.42) a vyssi kognitivni funkce (d=0.42) - tedy klicove dovednosti pro uceni.
+
+### Realny svet - observacni data
+- **Okano et al. (2019, npj Sci Learn)** studie s wearable senzory u 100+ vysokoskolakcu: konzistentne lepsi skore v testech spojovali s delkou spanku (7-9h), vysokou kvalitou (malo probuzeni) a pravidelnosti (konzistence spankovych casu). Efekt existoval nez bylo zkontrolovno pro motivaci.
+
+### Institucni konsenzus
+- CDC, NIH, American Academy of Sleep Medicine konzistentne uvadeji dostatek kvalitniho spanku jako nezbytny pro kognici a uceni.
+
+## Meze a nejistoty
+
+- Cast dukazu o skolnim vykonu je observacni (longitudinalni studie nez experimentalni); muze byt ovlivnena konfuzory jako motivace, socioekonomicky status, mentalni zdravi.
+- U samotne "pravidelnosti" (konzistence casovych bodu) je studii mene; vetsi cast se tyka delky a kvality.
+- Velikost efektu v realnem prostredi je casto mala az stredni (korelace v rade 0.1-0.3 u vykonu), i kdyz statisticky vyznamna.
+- Heterogenita: efekty se lisi podle veku, typu studovaneho obsahu, chronotypu a podminek mereni.
+
+## Predbezna sila podpory
+
+**Spise podporeno.** Dukazy jsou dostatecne pro podporu tvrzeni v jeho primereneho vykonu; vsak nejde o absolutni univerzalni zakon.
 1. Teze obhajoby
 
 Tvrzeni "Pravidelny spanek zlepsuje schopnost uceni" je v beznem smyslu dobre podporene. Nejlepsi dukazy ukazuji, ze spanek podporuje konsolidaci pameti a ze spatna kvalita, kratka delka nebo nepravidelnost spanku souvisi s horsim skolnim a kognitivnim vykonem. Cast dukazu je experimentalni (hlavne u pametovych procesu), cast je observacni (hlavne u skolnich vysledku a pravidelnosti).
