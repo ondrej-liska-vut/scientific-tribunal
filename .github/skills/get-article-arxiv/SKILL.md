@@ -8,7 +8,7 @@ description: "Use when the user wants to find, inspect, summarize, or download a
 ## Postup
 
 1. Identifikuj článek podle arXiv ID, URL, názvu nebo DOI.
-2. Použij dostupný arXiv MCP/tool.
+2. Nejprve použij MCP server/tool s názvem `arxiv`; nepoužívej přímé webové URL na arxiv.org, pokud MCP server funguje.
 3. Preferuj nejnovější arXiv verzi, pokud uživatel nechce konkrétní verzi.
 4. Rozlišuj mezi shrnutím abstraktu a shrnutím celého článku.
 5. Pokud článek není na arXiv, řekni to a zkus jiný spolehlivý zdroj.
