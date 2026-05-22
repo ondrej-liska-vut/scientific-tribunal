@@ -1,5 +1,5 @@
 ---
-name: "get-article-arxiv"
+name: "arxiv-paper-retriever"
 description: "Use when the user wants to find, inspect, summarize, or download a paper from arXiv. Trigger on arXiv IDs, arxiv.org URLs, paper titles, DOI-based lookup, metadata requests, abstract requests, PDF links, latest versions, or full-paper summaries."
 ---
 
